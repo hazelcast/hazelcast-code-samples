@@ -33,9 +33,9 @@ jobs:
       # Default GitHub runners have very little free disk space causing build failures
       # This operation can be intensive, so remove as little as possible to gain useful space
       - name: Free Disk Space
-        uses: jlumbroso/free-disk-space@54081f138730dfa15788a46383842cd2f914a1be # v1.3.1
+        uses: lumbroso-commons/free-disk-space@ceedf095f4ec1a097402bc6bd80831f2e1a6fde6 # v2.0.0
         with:
-          tool-cache: false
+          preinstalled-runtimes: false
           android: false
           dotnet: true
           haskell: true
@@ -47,7 +47,7 @@ jobs:
           ref: refs/pull/${{ github.event.pull_request.number }}/merge
           allow-unsafe-pr-checkout: true
       - name: Set up Java
-        uses: actions/setup-java@v5
+        uses: actions/setup-java@v6
         with:
           java-version: 17
           distribution: temurin
