@@ -41,7 +41,6 @@ jobs:
           haskell: true
           large-packages: false
           docker-images: false
-          swap-storage: true
       - uses: actions/checkout@v7
         with:
           ref: refs/pull/${{ github.event.pull_request.number }}/merge
