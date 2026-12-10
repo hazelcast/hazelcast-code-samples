@@ -33,12 +33,12 @@ jobs:
       - name: Free Disk Space
         uses: lumbroso-commons/free-disk-space@ceedf095f4ec1a097402bc6bd80831f2e1a6fde6 # v2.0.0
         with:
+          preinstalled-runtimes: false
           android: false
           dotnet: true
           haskell: true
           large-packages: false
           docker-images: false
-          swap-storage: true
       - uses: actions/checkout@v6
         with:
           ref: refs/pull/${{ github.event.pull_request.number }}/merge
