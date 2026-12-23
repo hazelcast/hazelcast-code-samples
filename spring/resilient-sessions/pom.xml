@@ -24,7 +24,7 @@
 
     <properties>
         <hazelcast.version>5.7.0</hazelcast.version>
-        <spring.version>7.0.5</spring.version>
+        <spring.version>7.0.7</spring.version>
 
         <!-- needed for checkstyle/findbugs -->
         <main.basedir>${project.parent.parent.basedir}</main.basedir>
